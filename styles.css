@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  color: rgb(10, 10, 10);
+}
+
+h1,
+p {
+  font-size: 4.2rem;
+}
+
+button {
+  font-size: 4.2rem;
+  padding: 2.4rem;
+  margin: 1.2rem 0 0 0;
+  width: 300px;
+  border-radius: 150px;
+  border: 1px solid black;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button:hover {
+  background-color: grey;
+  transform: scale(1.1);
+}
+
+button:active {
+  background-color: rgb(90, 89, 89);
+  transform: scale(1.1);
+}
+
+input {
+  font-size: 4.2rem;
+  height: 100px;
+  display: block;
+  text-align: end;
+}
+
+.container {
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0 auto;
+}
